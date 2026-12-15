@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rocker Pizza · Los Ángeles</title>
+  <meta name="description" content="Rocker Pizza, pizzería en Los Ángeles. Arme su pizza de 33 cm con sus ingredientes favoritos y pídala por WhatsApp: delivery, para llevar o en el local.">
+  <meta name="theme-color" content="#f0e8db">
+  <meta property="og:title" content="Rocker Pizza · Los Ángeles">
+  <meta property="og:description" content="Rocker Pizza, pizzería en Los Ángeles. Arme su pizza de 33 cm con sus ingredientes favoritos y pídala por WhatsApp: delivery, para llevar o en el local.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dylazsn-web.github.io/rocker-pizza-demo/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./img/sabor-1.webp" as="image" type="image/webp" fetchpriority="high">
+  <style>html:root{--vermelho:#d42a20;--vermelho-press:#b2231b}</style>
+  <script type="module" crossorigin src="./assets/index-DMMYizn-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BVuRd76u.css">
+</head>
+<body class="is-loading">
+  <a class="skip" href="#pedido" data-go="pedido" data-focus=".opt__link">Ir al pedido</a>
+
+  <header class="nav" data-theme="claro">
+    <nav class="nav__links" aria-label="Secciones">
+      <a class="lnk" href="#cardapio" data-go="cardapio" data-focus=".plate-hit">Menú</a>
+      <a class="lnk" href="#forno" data-go="forno">Horno</a>
+      <a class="lnk" href="#pedido" data-go="pedido" data-focus=".opt__link">Pedir</a>
+    </nav>
+    <p class="nav__hours">Atendiendo todos los días, 15:00 a 22:30</p>
+  </header>
+
+  <main>
+    <!-- El escenario: un solo pin, del hero a la tarjeta de pedido. La pizza atraviesa todas las escenas. -->
+    <section class="film" id="topo" aria-label="Rocker Pizza: del horno a la caja">
+      <div class="stage">
+        <div class="stage__bg" aria-hidden="true"></div>
+
+        <!-- capas de atrás: la palabra, los nombres de los sabores y la ventana (horno, masa, caja) -->
+        <h1 class="word" data-rise><span class="word__in">ROCKER</span></h1>
+
+        <div class="names" aria-hidden="true">
+          <p class="name" data-rise data-i="0"><span class="name__in">3 ingredientes</span></p>
+          <p class="name" data-rise data-i="1"><span class="name__in">5 ingredientes</span></p>
+          <p class="name" data-rise data-i="2"><span class="name__in">Promo 2</span></p>
+        </div>
+
+        <div class="win" aria-hidden="true">
+          <div class="win__layer win__layer--forno"><img src="./img/forno.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--massa"><img src="./img/massa.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--kraft"></div>
+          <div class="win__layer win__layer--caixa"><img src="./img/caixa-base.webp" alt="" width="1200" height="1200" decoding="async"></div>
+          <i class="win__lip"></i>
+        </div>
+
+        <!-- la pizza: entera, en porciones y en el plato giratorio del menú -->
+        <div class="pz" aria-hidden="true">
+          <i class="pz__shadow"></i>
+          <div class="pz__body">
+            <img class="pz__whole" src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async">
+            <div class="pz__slices"></div>
+            <div class="pz__cuts"><i></i><i></i><i></i><i></i></div>
+            <i class="pz__fire"></i>
+          </div>
+        </div>
+
+        <div class="platter" aria-hidden="true">
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-2.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-3.webp" alt="" width="1400" height="1400" decoding="async"></div>
+        </div>
+
+        <!-- capas del frente: la tapa de la caja y la tarjeta de pedido -->
+        <div class="lid" aria-hidden="true">
+          <div class="lid__flap">
+            <div class="lid__face lid__face--out"><span class="stamp">ROCKER</span><i class="lid__shade"></i></div>
+            <div class="lid__face lid__face--in"><i class="lid__shade"></i></div>
+          </div>
+        </div>
+
+        <!-- textos de cada escena (entran y salen por hito) -->
+        <div class="loader" aria-hidden="true">
+          <p class="loader__count"><span class="loader__num" data-to="100">0</span>&nbsp;%</p>
+          <p class="loader__cap">calentando el horno</p>
+        </div>
+
+        <div class="hero">
+          <p class="hero__left side">Pizza a su gusto<br>en Los Ángeles,<br>directo por WhatsApp.</p>
+          <p class="hero__right side">Delivery, para llevar<br>o en el local<br><a class="lnk" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pida por WhatsApp</a></p>
+          <div class="cta-row"><a class="btn hero__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+        </div>
+
+        <div class="corte">
+          <h2 class="corte__title title">Hecha para<br>compartir.</h2>
+          <p class="corte__text side">Masa de 33&nbsp;cm con salsa de tomate. Usted elige los ingredientes.</p>
+        </div>
+
+        <section class="menu" id="cardapio" aria-label="Menú">
+          <h2 class="sr-only">Menú: 3 sabores</h2>
+          <button class="plate-hit" type="button" aria-label="Girar el plato al siguiente sabor"></button>
+          <ol class="menu__list">
+            <li class="flavor" data-i="0">
+              <h3 class="sr-only">3 ingredientes</h3>
+              <p class="flavor__step">Sabor 1 de 3</p>
+              <p class="flavor__desc side">Masa de 33 cm con salsa de tomate. Elija 3: salame, aceituna, carne, tomate, doble queso, pepperoni, maíz, camarón, pimentón, champiñón, choricillo, pollo crispy, piña, palmito o tocino.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20pedir%20una%20pizza%20de%203%20ingredientes%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir 3 ingredientes</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="1">
+              <h3 class="sr-only">5 ingredientes</h3>
+              <p class="flavor__step">Sabor 2 de 3</p>
+              <p class="flavor__desc side">Masa de 33 cm con salsa de tomate. Elija 5 de la misma lista: salame, aceituna, carne, tomate, doble queso, pepperoni, maíz, camarón, pimentón, champiñón, choricillo, pollo crispy, piña, palmito o tocino.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20pedir%20una%20pizza%20de%205%20ingredientes%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir 5 ingredientes</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="2">
+              <h3 class="sr-only">Promo 2 pizzas</h3>
+              <p class="flavor__step">Sabor 3 de 3</p>
+              <p class="flavor__desc side">Arme 2 pizzas, cada una con 3 ingredientes favoritos. También hay promo de 3 pizzas.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20pedir%20la%20promo%20de%202%20pizzas%20con%203%20ingredientes%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir promo 2 pizzas</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="forno" id="forno" aria-label="Horno">
+          <h2 class="forno__title title">Directo<br><em>del horno.</em></h2>
+          <p class="forno__text side">Elija su pizza, sus ingredientes y pídala por WhatsApp.</p>
+        </section>
+
+        <section class="massa" aria-label="Masa">
+          <h2 class="massa__num" data-rise><span class="massa__in">Masa</span></h2>
+          <p class="massa__cap">la base de cada pizza</p>
+          <p class="massa__glass">La base de cada pizza.</p>
+        </section>
+
+        <section class="order" id="pedido" aria-label="Pedido">
+          <div class="order__card">
+            <div class="order__head">
+              <span class="stamp order__stamp" aria-hidden="true">ROCKER</span>
+              <h2 class="order__title title">¿Cómo prefiere<br>su pedido?</h2>
+            </div>
+            <ul class="order__opts">
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20pedir%20una%20pizza%20para%20delivery." target="_blank" rel="noopener">
+                  <span class="opt__name">Delivery</span>
+                  <span class="opt__desc">Escríbanos su pedido y su dirección por WhatsApp.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20pedir%20una%20pizza%20para%20retirar%20en%20el%20local." target="_blank" rel="noopener">
+                  <span class="opt__name">Para llevar</span>
+                  <span class="opt__desc">Pida por WhatsApp y retírela en Alfonso Carrasco 141.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt" id="reservas">
+                <a class="opt__link" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+                  <span class="opt__name">Pedir por WhatsApp</span>
+                  <span class="opt__desc">Vea la carta, elija sus ingredientes y escríbanos su pedido.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <i class="stage__dim" aria-hidden="true"></i>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página: el espejo del hero. La palabra crece detrás de las colinas del grabado. -->
+  <footer class="rodape">
+    <div class="rodape__tear" aria-hidden="true"></div>
+    <div class="rodape__top">
+      <p class="rodape__lead title">Usted elige,<br>nosotros horneamos.</p>
+      <a class="btn rodape__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="rodape__info">
+      <p><span class="rodape__k">Horario</span>Todos los días, 15:00 a 22:30</p>
+      <p><span class="rodape__k">Dirección</span>Alfonso Carrasco 141, población Victoria, Los Ángeles</p>
+      <p><span class="rodape__k">Pedidos</span><a class="lnk" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">+56 9 8970 5094</a></p>
+      <p><span class="rodape__k">Síganos</span><a class="lnk" href="https://wa.me/56989705094?text=Hola%20Rocker%20Pizza%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div class="rodape__scene">
+      <p class="rodape__word" data-rise aria-hidden="true"><span class="rodape__in">ROCKER</span></p>
+      <img class="rodape__land" src="./img/gravura.webp" alt="Grabado de campos de trigo, plantas de tomate y una casa con horno de leña" width="2000" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="rodape__end">
+      <p>© 2026 Rocker Pizza · Fotos ilustrativas</p>
+      <a class="lnk" href="#topo" data-go="topo">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
